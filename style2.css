@@ -1,0 +1,359 @@
+body {
+    font-family: 'Roboto',sans-serif;
+    color: #333;
+    background-color: #f8f9fa;
+}
+
+/* header info */
+.header {
+    background-color: #212934;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 50px;
+    font-size: 14px;
+}
+
+.header i {
+    margin-right: 8px;
+}
+
+.info span,
+.social-icon span {
+    margin-right: 20px;
+
+}
+
+
+header {
+    background-color: white;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+
+}
+
+.logo span {
+    font-size: 28px;
+    font-weight: bold;
+    color: #59ab6e;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+}
+
+nav a {
+    text-decoration: none;
+    /*under line line nhi aati */
+    margin: 0 15px;
+    /* words ke beech me space*/
+    font-weight: 500;
+    color: #333;
+
+
+}
+
+nav.icons i {
+    margin-left: 15px;
+    cursor: pointer;
+}
+
+
+/*main body*/
+
+.main-content {
+    display: flex;
+    justify-content: space-between;
+    padding: 80px 100px;
+    align-items: center;
+    background-color: #f8f9fa;
+}
+
+.slide{
+    max-width: 500px;
+    margin-right: 20px;
+}
+
+.slide h2 {
+    font-size: 30px;
+    color: #212934;
+    margin-bottom: 20px;
+}
+
+.slide h1 {
+    max-width: 500px;
+    font-size: 50px;
+}
+
+.slide-image img {
+    border-radius: 10px;
+    max-width: 450px;
+    height: auto;
+}
+.slide h3{
+    font-size: 16px;
+    color: #6c757d;
+    max-width: 500px;
+    line-height: 1.6;
+}
+
+/* .product-section {} */
+
+.product-section .product-box {
+    width: 80%;
+    margin: 0px auto;
+}
+
+.product-section .title {
+    font-size: 48px;
+    text-align: center;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 100;
+    margin-bottom: 10px;
+}
+
+.product-section .sub-title {
+    font-size: 20px;
+    text-align: center;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 100;
+    /* padding: 0px 40px; */
+    width: 70%;
+    margin: 0px auto;
+}
+
+.product-section .product-card {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+
+.product-section .cards {
+    width: 300px;
+}
+
+.product-section .cards img {
+    width: 300px;
+    border-radius: 50%;
+}
+
+.product-section .cards h3 {
+    text-align: center;
+
+}
+
+.product-section .cards div {
+    width: 100px;
+    margin: 10px auto;
+
+}
+
+.product-section .cards button {
+    padding: 6px 8px;
+    font-size: 20px;
+    background-color: #59ab6e;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: 100;
+}
+
+.product-card {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.cards {
+    background-color: white;
+    padding: 20px;
+    /* do div ke beech ka space vertically*/
+    border-radius: 12px;
+    width: 250px;
+    text-align: center;
+    box-shadow: 0 4px 4px 10px;
+}
+
+.cards img {
+    /* max-width: 100%; */
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.product {
+    padding: 60px 50px;
+    text-align: center;
+}
+
+.product h2 {
+    font-size: 28px;
+    color: #212934;
+    margin-bottom: 10px;
+}
+
+.product p {
+    font-size: 15px;
+    color: #777;
+    max-width: 600px;
+    /*esse words upar niche hote hai */
+    margin: auto;
+    margin-bottom: 40px;
+
+}
+
+.product.cards {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+
+    /* width: 100px;
+    margin: 10px auto; */
+}
+
+
+/* footer */
+footer {
+    background-color: #212934;
+    padding: 60px 50px;
+    color: white;
+    padding: 50px;
+}
+
+.footer-box {
+
+    display: flex;
+    /* grid-template-columns:repeat(auto-fit); */
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 30px;
+    /* hr line niche arhi hai */
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.footer-col {
+    flex: 1;
+    max-width: 200px;
+
+    color: #59ab6e;
+}
+
+.footer-col h2 {
+    color: #59ab6e;
+    font-size: 18px;
+    margin-bottom: 20px;
+
+}
+
+.footer-col ul {
+    list-style: none;
+    padding:0;
+}
+
+.footer-col ul li{
+    margin-bottom: 12px;
+    color:whitesmoke;
+}
+
+.footer-col ul li a{
+    color:whitesmoke;
+    text-decoration: none;
+}
+
+.footer-col ul li i{
+    margin-right:10px;
+    color: #59ab6e;
+}
+
+.footer-col a:hover{
+    color: #59ab6e;
+}
+
+
+/* social icons */
+
+.footer-social{
+    display:flex;
+    gap:15px;
+    margin-top: 20px;
+}
+
+.social-icons i{
+    color:white;
+    background-color: #333b43;
+    padding:8px;
+    border-radius: 50%; /*circle banana  */
+    font-size: 16px;
+    transition: 0.3s;
+
+}
+
+.social-icons i:hover{
+    background-color: whitesmoke;
+}
+
+/* subscibe */
+.subscribe{
+    display:flex;
+    align-items: stretch;
+    margin-top: 20px;
+
+    max-width:300px;
+    /* gap:0px; */
+}
+
+.subscribe input[type=email]{
+    padding:8px 12px;
+    border: none;
+    border-radius: 4px 0 0 4px;
+    flex: 1;
+    max-width: 100%;
+    outline:none;
+    height:24px;
+}
+
+.subscribe button{
+    padding:10px 20px;
+    font-size:14px;
+    border: none;
+    background-color: #59ab6e;
+    border-radius: 0 4px 4px 0;
+    height:40px;
+
+
+}
+
+/* copyright */
+.footer-bottom{
+    text-align: left;
+    margin-top: 30px;
+    /* font-size: 15px; */
+    color: #aaa;
+    /* border-bottom: 3px ; */
+
+}
+
+
+/* .footer-col ul li {
+
+    margin-bottom: 16px;
+    font-size: 15px;
+    list-style: none;
+
+}
+
+.footer-col li {
+    text-decoration: none;
+    color: white;
+
+} */
